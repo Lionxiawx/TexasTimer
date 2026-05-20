@@ -1,0 +1,635 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9307D8752FBCA13C0058E481 /* TexasTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9307D8742FBCA13C0058E481 /* TexasTimerApp.swift */; };
+		9307D8772FBCA13C0058E481 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9307D8762FBCA13C0058E481 /* ContentView.swift */; };
+		9307D8792FBCA13F0058E481 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9307D8782FBCA13F0058E481 /* Assets.xcassets */; };
+		9307D87C2FBCA13F0058E481 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9307D87B2FBCA13F0058E481 /* Preview Assets.xcassets */; };
+		9307D8862FBCA13F0058E481 /* TexasTimerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9307D8852FBCA13F0058E481 /* TexasTimerTests.swift */; };
+		9307D8902FBCA13F0058E481 /* TexasTimerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9307D88F2FBCA13F0058E481 /* TexasTimerUITests.swift */; };
+		9307D8922FBCA13F0058E481 /* TexasTimerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9307D8912FBCA13F0058E481 /* TexasTimerUITestsLaunchTests.swift */; };
+		AA0000012FBCA20000000001 /* BlindLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000022FBCA20000000001 /* BlindLevel.swift */; };
+		AA0000032FBCA20000000001 /* BlindStructure.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000042FBCA20000000001 /* BlindStructure.swift */; };
+		AA0000052FBCA20000000001 /* PresetStructures.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000062FBCA20000000001 /* PresetStructures.swift */; };
+		AA0000072FBCA20000000001 /* TournamentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000082FBCA20000000001 /* TournamentManager.swift */; };
+		AA0000092FBCA20000000001 /* ConfigurationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000A2FBCA20000000001 /* ConfigurationView.swift */; };
+		AA00000B2FBCA20000000001 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000C2FBCA20000000001 /* TimerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9307D8822FBCA13F0058E481 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9307D8692FBCA13C0058E481 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9307D8702FBCA13C0058E481;
+			remoteInfo = TexasTimer;
+		};
+		9307D88C2FBCA13F0058E481 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9307D8692FBCA13C0058E481 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9307D8702FBCA13C0058E481;
+			remoteInfo = TexasTimer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9307D8712FBCA13C0058E481 /* TexasTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TexasTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9307D8742FBCA13C0058E481 /* TexasTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TexasTimerApp.swift; sourceTree = "<group>"; };
+		9307D8762FBCA13C0058E481 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9307D8782FBCA13F0058E481 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9307D87B2FBCA13F0058E481 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9307D8812FBCA13F0058E481 /* TexasTimerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TexasTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9307D8852FBCA13F0058E481 /* TexasTimerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TexasTimerTests.swift; sourceTree = "<group>"; };
+		9307D88B2FBCA13F0058E481 /* TexasTimerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TexasTimerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9307D88F2FBCA13F0058E481 /* TexasTimerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TexasTimerUITests.swift; sourceTree = "<group>"; };
+		9307D8912FBCA13F0058E481 /* TexasTimerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TexasTimerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		AA0000022FBCA20000000001 /* BlindLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlindLevel.swift; sourceTree = "<group>"; };
+		AA0000042FBCA20000000001 /* BlindStructure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlindStructure.swift; sourceTree = "<group>"; };
+		AA0000062FBCA20000000001 /* PresetStructures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetStructures.swift; sourceTree = "<group>"; };
+		AA0000082FBCA20000000001 /* TournamentManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TournamentManager.swift; sourceTree = "<group>"; };
+		AA00000A2FBCA20000000001 /* ConfigurationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationView.swift; sourceTree = "<group>"; };
+		AA00000C2FBCA20000000001 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9307D86E2FBCA13C0058E481 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D87E2FBCA13F0058E481 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D8882FBCA13F0058E481 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9307D8682FBCA13C0058E481 = {
+			isa = PBXGroup;
+			children = (
+				9307D8732FBCA13C0058E481 /* TexasTimer */,
+				9307D8842FBCA13F0058E481 /* TexasTimerTests */,
+				9307D88E2FBCA13F0058E481 /* TexasTimerUITests */,
+				9307D8722FBCA13C0058E481 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9307D8722FBCA13C0058E481 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9307D8712FBCA13C0058E481 /* TexasTimer.app */,
+				9307D8812FBCA13F0058E481 /* TexasTimerTests.xctest */,
+				9307D88B2FBCA13F0058E481 /* TexasTimerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9307D8732FBCA13C0058E481 /* TexasTimer */ = {
+			isa = PBXGroup;
+			children = (
+				9307D8742FBCA13C0058E481 /* TexasTimerApp.swift */,
+				9307D8762FBCA13C0058E481 /* ContentView.swift */,
+				AA0000102FBCA20000000001 /* Models */,
+				AA0000112FBCA20000000001 /* Managers */,
+				AA0000122FBCA20000000001 /* Views */,
+				9307D8782FBCA13F0058E481 /* Assets.xcassets */,
+				9307D87A2FBCA13F0058E481 /* Preview Content */,
+			);
+			path = TexasTimer;
+			sourceTree = "<group>";
+		};
+		9307D87A2FBCA13F0058E481 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9307D87B2FBCA13F0058E481 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9307D8842FBCA13F0058E481 /* TexasTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				9307D8852FBCA13F0058E481 /* TexasTimerTests.swift */,
+			);
+			path = TexasTimerTests;
+			sourceTree = "<group>";
+		};
+		9307D88E2FBCA13F0058E481 /* TexasTimerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9307D88F2FBCA13F0058E481 /* TexasTimerUITests.swift */,
+				9307D8912FBCA13F0058E481 /* TexasTimerUITestsLaunchTests.swift */,
+			);
+			path = TexasTimerUITests;
+			sourceTree = "<group>";
+		};
+		AA0000102FBCA20000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000022FBCA20000000001 /* BlindLevel.swift */,
+				AA0000042FBCA20000000001 /* BlindStructure.swift */,
+				AA0000062FBCA20000000001 /* PresetStructures.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA0000112FBCA20000000001 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000082FBCA20000000001 /* TournamentManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		AA0000122FBCA20000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000A2FBCA20000000001 /* ConfigurationView.swift */,
+				AA00000C2FBCA20000000001 /* TimerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9307D8702FBCA13C0058E481 /* TexasTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9307D8952FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimer" */;
+			buildPhases = (
+				9307D86D2FBCA13C0058E481 /* Sources */,
+				9307D86E2FBCA13C0058E481 /* Frameworks */,
+				9307D86F2FBCA13C0058E481 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TexasTimer;
+			productName = TexasTimer;
+			productReference = 9307D8712FBCA13C0058E481 /* TexasTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9307D8802FBCA13F0058E481 /* TexasTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9307D8982FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimerTests" */;
+			buildPhases = (
+				9307D87D2FBCA13F0058E481 /* Sources */,
+				9307D87E2FBCA13F0058E481 /* Frameworks */,
+				9307D87F2FBCA13F0058E481 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9307D8832FBCA13F0058E481 /* PBXTargetDependency */,
+			);
+			name = TexasTimerTests;
+			productName = TexasTimerTests;
+			productReference = 9307D8812FBCA13F0058E481 /* TexasTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9307D88A2FBCA13F0058E481 /* TexasTimerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9307D89B2FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimerUITests" */;
+			buildPhases = (
+				9307D8872FBCA13F0058E481 /* Sources */,
+				9307D8882FBCA13F0058E481 /* Frameworks */,
+				9307D8892FBCA13F0058E481 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9307D88D2FBCA13F0058E481 /* PBXTargetDependency */,
+			);
+			name = TexasTimerUITests;
+			productName = TexasTimerUITests;
+			productReference = 9307D88B2FBCA13F0058E481 /* TexasTimerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9307D8692FBCA13C0058E481 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					9307D8702FBCA13C0058E481 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					9307D8802FBCA13F0058E481 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 9307D8702FBCA13C0058E481;
+					};
+					9307D88A2FBCA13F0058E481 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 9307D8702FBCA13C0058E481;
+					};
+				};
+			};
+			buildConfigurationList = 9307D86C2FBCA13C0058E481 /* Build configuration list for PBXProject "TexasTimer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9307D8682FBCA13C0058E481;
+			productRefGroup = 9307D8722FBCA13C0058E481 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9307D8702FBCA13C0058E481 /* TexasTimer */,
+				9307D8802FBCA13F0058E481 /* TexasTimerTests */,
+				9307D88A2FBCA13F0058E481 /* TexasTimerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9307D86F2FBCA13C0058E481 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9307D87C2FBCA13F0058E481 /* Preview Assets.xcassets in Resources */,
+				9307D8792FBCA13F0058E481 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D87F2FBCA13F0058E481 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D8892FBCA13F0058E481 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9307D86D2FBCA13C0058E481 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9307D8772FBCA13C0058E481 /* ContentView.swift in Sources */,
+				9307D8752FBCA13C0058E481 /* TexasTimerApp.swift in Sources */,
+				AA0000012FBCA20000000001 /* BlindLevel.swift in Sources */,
+				AA0000032FBCA20000000001 /* BlindStructure.swift in Sources */,
+				AA0000052FBCA20000000001 /* PresetStructures.swift in Sources */,
+				AA0000072FBCA20000000001 /* TournamentManager.swift in Sources */,
+				AA0000092FBCA20000000001 /* ConfigurationView.swift in Sources */,
+				AA00000B2FBCA20000000001 /* TimerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D87D2FBCA13F0058E481 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9307D8862FBCA13F0058E481 /* TexasTimerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9307D8872FBCA13F0058E481 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9307D8922FBCA13F0058E481 /* TexasTimerUITestsLaunchTests.swift in Sources */,
+				9307D8902FBCA13F0058E481 /* TexasTimerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9307D8832FBCA13F0058E481 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9307D8702FBCA13C0058E481 /* TexasTimer */;
+			targetProxy = 9307D8822FBCA13F0058E481 /* PBXContainerItemProxy */;
+		};
+		9307D88D2FBCA13F0058E481 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9307D8702FBCA13C0058E481 /* TexasTimer */;
+			targetProxy = 9307D88C2FBCA13F0058E481 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9307D8932FBCA13F0058E481 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9307D8942FBCA13F0058E481 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9307D8962FBCA13F0058E481 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TexasTimer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9307D8972FBCA13F0058E481 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TexasTimer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9307D8992FBCA13F0058E481 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TexasTimer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TexasTimer";
+			};
+			name = Debug;
+		};
+		9307D89A2FBCA13F0058E481 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TexasTimer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TexasTimer";
+			};
+			name = Release;
+		};
+		9307D89C2FBCA13F0058E481 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TexasTimer;
+			};
+			name = Debug;
+		};
+		9307D89D2FBCA13F0058E481 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiawx.TexasTimerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TexasTimer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9307D86C2FBCA13C0058E481 /* Build configuration list for PBXProject "TexasTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9307D8932FBCA13F0058E481 /* Debug */,
+				9307D8942FBCA13F0058E481 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9307D8952FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9307D8962FBCA13F0058E481 /* Debug */,
+				9307D8972FBCA13F0058E481 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9307D8982FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9307D8992FBCA13F0058E481 /* Debug */,
+				9307D89A2FBCA13F0058E481 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9307D89B2FBCA13F0058E481 /* Build configuration list for PBXNativeTarget "TexasTimerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9307D89C2FBCA13F0058E481 /* Debug */,
+				9307D89D2FBCA13F0058E481 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9307D8692FBCA13C0058E481 /* Project object */;
+}
